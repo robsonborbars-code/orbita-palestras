@@ -1,0 +1,4 @@
+# Esboço: liberar quando o domínio estiver definido e as páginas sem noindex.
+User-agent: *
+Disallow: /
+# Sitemap: https://[DOMINIO]/sitemap.xml
